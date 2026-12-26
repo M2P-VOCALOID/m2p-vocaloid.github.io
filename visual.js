@@ -24,7 +24,7 @@ function visualizer(input={}){
   $('.vis-controls').append(pause);
   function appendFile(item){
     if(files.has(item.id))return;
-    files.set(item.id,item);source.add(new Option(item.id==='wave00'?'テスト音源（AI生成）':item.title,item.id));
+    files.set(item.id,item);source.add(new Option(item.title,item.id));
   }
   appendFile({id:'beat',title:'リズムテスト（AI生成）',src:'assets/beat-test.mp3'});
   allItems().filter(f=>f.kind.startsWith('audio/')).forEach(appendFile);
@@ -67,7 +67,7 @@ function visualizer(input={}){
     }else{
       const item=files.get(key);
       txt(display,item.title+'  //  AUDIO');
-      const info=key==='local'?'音源は端末内でのみ再生されます。':key==='wave00'||key==='beat'?'AI生成の試聴用音源です。':'';
+      const info=key==='local'?'音源は端末内でのみ再生されます。':key==='beat'?'AI生成の試聴用音源です。':'';
       txt(hint,'再生すると、Orbitのロゴが低音に合わせて跳ねます。'+info);
       audio=create('audio');audio.controls=true;audio.preload='metadata';
       const el=audio;if(item.postedFile)el.crossOrigin='anonymous';output.append(el);el.src=item.src;

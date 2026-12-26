@@ -33,16 +33,16 @@ nav a,.time{height:100%;justify-content:center;gap:9px}
 .time svg{width:18px;height:18px}
 .banner{text-align:center;margin:auto;max-width:1520px}
 .dream{position:relative;isolation:isolate;overflow:hidden;container-type:inline-size;mask-image:linear-gradient(#000 92%,transparent)}
-.dream img{width:100%;height:auto}
+.dream img{width:100%;height:auto;aspect-ratio:2.85;object-fit:cover;object-position:center top}
 .wordmark{
- position:absolute;left:26.3%;top:50.6%;transform:translate(-50%,-50%);
+ position:absolute;left:24%;top:41%;transform:translate(-50%,-50%);
  color:#fff;font:700 min(13.8vw,210px)/1 "Helvetica Neue",Helvetica,Arial,sans-serif;
  font-size:13.8cqw;letter-spacing:-.054em;padding-right:.054em;
- white-space:nowrap;font-kerning:normal
+ white-space:nowrap;font-kerning:normal;text-shadow:0 .012em .065em #000b28a8
 }
 /* ブラウン管の細い走査線と、ゆっくり通り過ぎる同期ノイズ */
 .dream::before,.dream::after{content:"";position:absolute;left:0;width:100%;pointer-events:none}
-.dream::before{inset:0;background:repeating-linear-gradient(0deg,#05062c1a 0 1px,#ffffff06 1px 2px,transparent 2px 3px)}
+.dream::before{inset:0;background:radial-gradient(ellipse 37% 18cqw at 24% 14.4cqw,#020a28ad 0%,#020a288a 38%,transparent 92%),repeating-linear-gradient(0deg,#05062c1a 0 1px,#ffffff06 1px 2px,transparent 2px 3px)}
 .dream::after{
  top:-28%;height:27%;opacity:.66;
  background:linear-gradient(transparent 4%,#b8e6ff14 50%,#ebffff28 56%,#0718430d 58%,transparent 85%),
@@ -182,8 +182,8 @@ body:has(.zoom){overflow:hidden}
  .tag span{font-size:1.1rem}.tag:before,.tag:after{width:9vw}
  .row small{display:block;margin:3px 0 0}
  li{display:block;padding:10px 2px}li time{display:block}
- .banner{overflow:hidden}
- .dream{width:120%;margin-left:-10%}
+ .dream img{aspect-ratio:auto}
+ .wordmark{top:25.6%}
  .player{grid-template-columns:1fr 1fr}
  .lcd{padding:10px}.counter{font-size:.78rem}
 }

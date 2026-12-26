@@ -74,9 +74,7 @@ const works=[
   ['2025.10.22','M3-2025秋に向けたコンピレーションEPのクロスフェード。「memory leak_01」として公開。']
 ].map(([date,notes],i)=>({date,notes,index:i,id:tracks[i][1],kind:'track',title:tracks[i][0],img:'assets/'+tracks[i][1]+'.jpg'})).sort((a,b)=>b.date.localeCompare(a.date));
 const scraps=[
-  {id:'future',kind:'text',title:'届かなかった未来.txt',notes:'朝、古いパソコンが起動した。\n時計だけが十五年前で止まっていた。\n\nあの頃の僕が、デスクトップに\n「いつか」という名前のフォルダを作っていた。\n\n開くと、何もなかった。\n\n今日の音をひとつ、そこに保存した。',date:'テキスト',caption:'このサイトのための短い創作。'},
-  {id:'wave00',kind:'audio/mpeg',title:'sound_test_00.mp3',date:'試聴音源 · 0:20',src:'assets/test-00.mp3',notes:'サイトの初期案でプレーヤーを試すためにAIで作った20秒の環境音楽。M2Pの楽曲とは別のテスト音源です。'},
-  {id:'first',kind:'image',title:'desktop_old.webp',date:'旧背景',img:'assets/first-draft.webp',notes:'最初のデザイン案で生成した夕暮れの街。現在のコラージュにたどり着く前の、もう一つのデスクトップ。'}
+  {id:'future',kind:'text',title:'届かなかった未来.txt',notes:'朝、古いパソコンが起動した。\n時計だけが十五年前で止まっていた。\n\nあの頃の僕が、デスクトップに\n「いつか」という名前のフォルダを作っていた。\n\n開くと、何もなかった。\n\n今日の音をひとつ、そこに保存した。',date:'テキスト',caption:'このサイトのための短い創作。'}
 ];
 let library={items:[],notes:[]},networkError='';
 let restored=new Set();
