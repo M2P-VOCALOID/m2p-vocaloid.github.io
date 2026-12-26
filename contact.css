@@ -1,0 +1,44 @@
+.platforms .mail-entry{grid-column:1/-1;min-height:40px}
+#utility[data-app=contact]:not(.large){width:min(96vw,610px)}
+.mail-sheet{max-width:740px;margin:auto;padding:3px;background:#fffef8;color:#111332;position:relative}
+.mail-sheet::before,.mail-sheet::after{display:block;content:"";height:6px;background:repeating-linear-gradient(-56deg,#2645ba 0 14px,transparent 14px 24px,#db4961 24px 38px,transparent 38px 48px)}
+.mail-head,.mail-route{margin:0 clamp(13px,3.8vw,26px)}
+.mail-head{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:16px 0 14px}
+#util-page .mail-head h3{font-size:clamp(1.25rem,4.6vw,1.6rem);letter-spacing:.045em;color:#000071}
+.mail-head p{font:bold 1rem var(--mono);letter-spacing:.07em;color:#545576;margin-top:6px}
+.postage{width:136px;position:relative;display:flex;justify-content:flex-end;padding-right:3px}
+.postage img{border:3px solid white;outline:2px dashed #6785ce;transform:rotate(6deg);box-shadow:1px 2px 2px #4156a090;box-sizing:content-box}
+.postage svg{position:absolute;left:0;top:-1px;width:106px;height:60px;transform:rotate(-12deg);color:#20296bc7}
+.mail-route{border-top:1px dashed #8386a6;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;padding:21px 0}
+.mail-route>svg{width:44px;height:44px;filter:drop-shadow(2px 2px 0 #0002)}
+.mail-route h4{font-size:1.09rem;line-height:1.45;margin:0}
+.mail-route p{line-height:1.7;font-size:.94rem;margin:6px 0 12px;color:#34354c}
+.mail-route .tools-row{column-gap:14px;row-gap:8px}
+.mail-route .util-btn{font-weight:bold;min-height:39px}
+.mail-route .util-btn svg{width:16px;height:16px}
+.mail-route .util-btn:hover{color:#000080}
+.mail-pending{display:inline-flex;align-items:center;gap:6px;color:#545578;font-size:.9rem}
+.mail-pending svg{width:16px;height:16px}
+.mail-settings{max-width:740px;margin:6px auto 0;font-size:.88rem}
+.mail-settings summary{cursor:pointer;padding:6px 3px;color:#21213c}
+.mail-settings summary:hover{text-decoration:underline}
+.mail-settings form{padding:9px}
+.mail-settings [role=status]:not(:empty){padding-top:10px}
+@media(max-width:480px){
+ .mail-head{padding:13px 0}
+ .mail-route{gap:9px;padding:16px 0}
+ .mail-route>svg{width:29px;height:29px}
+ .mail-route h4{font-size:1rem}
+ .mail-route p{font-size:.9rem}
+ .mail-route .util-btn{font-size:.88rem;padding:8px 10px}
+ .postage{width:100px}
+ .postage svg{width:80px;height:49px}
+ .postage img{width:41px;height:41px}
+}
+@media(max-width:360px){
+ .mail-route h4{font-size:.95rem}
+ .mail-head,.mail-route{margin:0 9px}
+ .mail-route{grid-template-columns:1fr}
+ .mail-route>svg{display:none}
+ .mail-route .util-btn{min-height:41px}
+}

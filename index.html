@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000046">
+  <meta name="description" content="M2Pの音楽と活動の記録。Before I Knew、DrivenSnow、リミックス、EPの試聴動画と、楽曲制作・コラボのお問い合わせ窓口。">
+  <title>M2P :: Memory Reconstruction</title>
+  <link rel="icon" href="assets/avatar.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="desktop.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="trash-art" viewBox="0 0 40 40" shape-rendering="crispEdges">
+      <path fill="#10142c" d="M3 9h3V4h5V1h7v4h3V2h4V0h7v5h4v5h2v7h-2l-4 19h-4v2H11v-2H8L4 16H2V9z"/>
+      <path fill="#b9d5e4" d="M7 7h25v8H7z"/><path fill="white" d="M8 6h5V3h4v5h5V6h4V2h5v6h3v5L9 12z"/>
+      <path fill="#71719b" d="M9 8h5V6h2v3h3v3H9zM27 4h2v4h-2zM23 8h3v3h-3z"/>
+      <path fill="#b1c5dc" d="M3 10l16 3 17-3v5l-2 1-4 19-11 2-10-3-3-19-3-1z"/>
+      <path fill="#fff" d="M4 11l15 3v21l-9-2-3-18-3-1zM20 14l15-3v2l-15 3z"/>
+      <path fill="#768bb0" d="M5 14l14 3 16-3v2l-16 3-14-3zM20 20l13-3-3 17-10 2z"/>
+      <path fill="#b7f2ef" d="M21 19l10-1-2 15-8 2z"/>
+      <path fill="#007453" d="M16 24l3-5h3l2 4h2l-5 3v-3l-1-2-2 4zM15 25h4v4l-2-1-1 2h5v2h-7l-2-3 2-3zM23 27l3-2 2 5-2 2h-2v1l-3-3 3-2v2h1z"/>
+    </symbol>
+    <symbol id="album-art" viewBox="0 0 40 40" shape-rendering="crispEdges">
+      <path fill="#272014" d="M1 7h2V5h14v2h3V9h16v27H1z"/>
+      <path fill="#f2ae1c" d="M2 8h2V6h12v2h2v2h17v22H2z"/>
+      <path fill="#fff9a0" d="M2 8h15v2h18v2H4v18H2z"/>
+      <path fill="#191848" d="m9 10 21-8 6 17-22 7z"/><path fill="#fff" d="m10 11 19-7 6 14-21 7z"/>
+      <path fill="#3887e2" d="m12 12 16-6 5 12-18 5z"/><path fill="#faffff" d="M16 12h4v-2h4v4h-8zM27 10h3v2h-3z"/>
+      <path fill="#5eaa36" d="M14 19l6-3 4 1 3-4 6 4-15 7z"/>
+      <path fill="#201514" d="M7 16h31v6l-4 14H1z"/><path fill="#ffd442" d="M8 17h29v4l-4 14H3z"/>
+      <path fill="#fffca1" d="M8 17h29v2H10L4 34H3z"/><path fill="#f29d1c" d="M5 33h27l4-14h1l-4 16H3z"/>
+      <path fill="#fff4be" d="M16 24h14v5H16z"/><path fill="#995822" d="M18 26h10v1H18z"/>
+    </symbol>
+    <symbol id="visual-art" viewBox="0 0 40 40" shape-rendering="crispEdges">
+      <path fill="#08071f" d="M1 4h38v28H26v3h6v3H8v-3h6v-3H1z"/><path fill="#dbdeff" d="M2 5h35v26H2zM15 31h10v4h5v2H10v-2h5z"/>
+      <path fill="#656986" d="M3 29h32V6h3v25H3zM15 31h10v3H15zM10 36h21v1H10z"/>
+      <path fill="#010422" d="M5 8h29v18H5z"/><path stroke-width="3" stroke="#01f4ec" d="M8 24v-5m5 5V13m5 11v-8m5 8V11m5 13v-6m4 6v-9"/>
+      <path stroke-width="3" stroke="#eb59ed" d="M8 18v-2m5-4V9m5 6v-2m5-3V9m5 8v-3m4 0v-2"/>
+      <path stroke="#111438" d="M6 22h28M6 19h28M6 16h28M6 13h28M6 10h28"/><path fill="#00ab42" d="M30 27h4v2h-4z"/>
+    </symbol>
+    <symbol id="book-art" viewBox="0 0 40 40" shape-rendering="crispEdges">
+      <path fill="#151126" d="M1 11l23-7 12 9v17l-25 9L1 29z"/><path fill="#6662b5" d="M2 12l22-7 10 8v16l-22 8L2 28z"/>
+      <path fill="#e1ddff" d="M4 12l20-6 8 7-21 8z"/><path fill="#49439a" d="M2 13l8 8v14l-8-7z"/>
+      <path fill="#fdfbff" d="m12 22 22-8v13l-22 8z"/><path stroke="#a89bcb" d="m12 26 21-8M13 31l21-8"/>
+      <path fill="#2b1108" d="M33 1h4l3 3v4L21 27l-9 3 3-9z"/><path fill="#ffc63a" d="M32 4l5 4-17 17-4-4z"/>
+      <path fill="#fffc94" d="M32 4l2 2-16 17-2-2z"/><path fill="#ff7491" d="M34 2h2l3 3v2l-2 1-5-4z"/><path fill="#ffdabb" d="M16 22l4 4-5 1z"/>
+    </symbol>
+    <symbol id="mail-art" viewBox="0 0 40 40" shape-rendering="crispEdges">
+      <path fill="#080721" d="M1 15 20 2l19 13v22H1z"/>
+      <path fill="#4177cb" d="M3 16 20 4l17 12v18H3z"/>
+      <path fill="#12102d" d="M6 5h28v25H6z"/>
+      <path fill="#fff" d="M8 7h24v22H8z"/><path fill="#c3d5ff" d="M9 8h22v2H9zM10 22h20v3H10z"/>
+      <path fill="#950739" d="M14 13h2v-2h3v2h2v-2h3v2h2v4l-6 6-6-6z"/>
+      <path fill="#ff4384" d="M15 13h4v2h2v-2h4v3l-5 5-5-5z"/><path fill="#ffe3ff" d="M16 13h2v2h-2z"/>
+      <path fill="#121133" d="m2 14 18 12 18-12v22H2z"/>
+      <path fill="#b6dfff" d="m3 17 17 11 17-11v18H3z"/>
+      <path fill="#668fcb" d="M3 18v16l13-9 4 3 4-3 13 9V18l-17 12z"/>
+      <path fill="#f6ffff" d="M3 34 16 24l4 3 4-3 13 10z"/><path fill="#c9dbfa" d="M5 34 16 26l4 3 4-3 11 8z"/>
+      <path fill="#4465aa" d="M3 34h34v1H3z"/>
+    </symbol>
+    <symbol id="score-art" viewBox="0 0 40 40" shape-rendering="crispEdges">
+      <path fill="#151238" d="M5 1h22l8 8v30H5z"/><path fill="white" d="M7 3h19l7 7v27H7z"/>
+      <path fill="#9ca2ce" d="M25 3v8h8v-2h-6V3zM8 35h23V12h2v25H8z"/>
+      <path fill="#a2b6fc" d="M9 14h21v1H9zM9 18h21v1H9zM9 22h21v1H9zM9 26h21v1H9zM9 30h21v1H9z"/>
+      <path fill="#3424ad" d="M15 16l13-4v16h-2v2h-5v-5h5v-8l-9 3v11h-2v2h-5v-5h5z"/>
+      <path fill="#7873ed" d="M11 29h3v2h-3zM22 26h3v2h-3zM16 16l11-3v2l-11 3z"/>
+    </symbol>
+    <symbol id="chat-art" viewBox="0 0 40 40" shape-rendering="crispEdges">
+      <path fill="#131132" d="M12 14h25v2h2v16h-6v6h-2l-7-6H12z"/>
+      <path fill="#798be8" d="M14 16h23v14h-6v5l-6-5H14z"/>
+      <path fill="#b4f7ff" d="M15 16h21v12H15z"/>
+      <path fill="#111031" d="M3 4h25v2h2v17h-2v2H16l-8 6H6v-6H3v-2H1V6h2z"/>
+      <path fill="#fff" d="M4 6h23v2h1v14h-2v1H15l-7 5v-5H4v-2H3V8h1z"/>
+      <path fill="#a5b7f2" d="M26 8h2v14h-2v1H15l-7 5v-3l6-4h12z"/>
+      <path fill="#2531b0" d="M7 13h4v4H7zM14 13h4v4h-4zM21 13h4v4h-4z"/>
+    </symbol>
+    <symbol id="boot-art" viewBox="0 0 40 40">
+      <rect x="3" y="3" width="34" height="34" rx="7" fill="#782416" stroke="#180d1c" stroke-width="2"/>
+      <rect x="4" y="4" width="31" height="30" rx="5" fill="#ea5931" stroke="#ffe0ad" stroke-width="2"/>
+      <path fill="#ffa273" d="M8 7h23v4H8z"/><path fill="none" stroke="#fff" stroke-width="3.7" d="M20 9v12m-5-8a9 9 0 1 0 10 0"/>
+    </symbol>
+    <symbol id="pc" viewBox="0 0 20 18" shape-rendering="crispEdges">
+      <path fill="#090923" d="M1 0h15v1h2v1h1v10h-2v1h2v1h1v4H0v-5h3v-1H1z"/>
+      <path fill="#fff" d="M2 1h14v10H2zM1 14h17v3H1z"/>
+      <path fill="#aaaab2" d="M3 2h14v10H3zM6 12h8v2H6zM2 15h17v2H2z"/>
+      <path fill="#575768" d="M16 2h2v10h-2zM17 14h2v3h-2zM8 15h6v1H8z"/>
+      <path fill="#070724" d="M4 2h11v9H4z"/><path fill="#025b8e" d="M5 3h9v7H5z"/>
+      <path fill="#38c4e8" d="M5 3h9v2h-3v2H8v2H5z"/><path fill="#afffff" d="M5 3h5v1H7v1H5z"/>
+      <path fill="#39ff16" d="M3 15h2v1H3z"/>
+    </symbol>
+    <symbol id="disc" viewBox="0 0 20 20" shape-rendering="crispEdges">
+      <path fill="#111" d="M7 0h6v1h2v1h2v1h1v2h1v2h1v6h-1v2h-1v2h-2v1h-2v1h-2v1H7v-1H5v-1H3v-1H2v-2H1v-2H0V7h1V5h1V3h2V2h1V1h2z"/>
+      <circle cx="10" cy="10" r="9" fill="#9897a2"/><circle cx="9" cy="9" r="8" fill="#e6e5ef"/>
+      <path fill="#fff" d="m9 9 2-8-5 1-3 2-2 5zM11 11l-1 7 5-2 2-4z"/>
+      <path fill="#7ef5ff" d="m10 9 4-7 4 5zM9 11l-5 5-2-4z"/>
+      <path fill="#516fff" d="m11 9 7-3v3zM2 10l6 1-6 2z"/>
+      <path fill="#f071e4" d="m11 11 8-1-1 3zM8 9 1 7l1-2z"/>
+      <path fill="#ffe461" d="m9 12-3 5 3 1zM11 8l1-7 2 1z"/>
+      <circle cx="10" cy="10" r="3" fill="#777"/><circle cx="10" cy="10" r="2" fill="#12124a"/><path fill="white" d="M8 8h3v1H8z"/>
+    </symbol>
+    <symbol id="doc" viewBox="0 0 18 20" shape-rendering="crispEdges">
+      <path fill="#000" d="M1 0h11l5 5v15H1z"/><path fill="#fff" d="M2 1h9v5h5v13H2z"/>
+      <path fill="#a4a5bb" d="m12 2 3 3h-3zM14 6h2v13H2v-2h12z"/>
+      <path fill="#2261c7" d="M4 4h5v1H4zM4 7h9v1H4zM4 10h9v1H4zM4 13h7v1H4z"/>
+    </symbol>
+    <symbol id="globe" viewBox="0 0 20 20" shape-rendering="crispEdges">
+      <circle cx="10" cy="10" r="9.6" fill="#030220"/><circle cx="10" cy="10" r="8.6" fill="#0931bd"/>
+      <circle cx="9" cy="9" r="7" fill="#168bf3"/><path fill="#09c235" d="M5 3h6v2h-1v3H7v2H6v3H4v-2H2V7h2V5h1zM8 11h4v2h3v1h-3v2H9v2H8zM14 4h2v2h2v5h-3V9h-2V6h1z"/>
+      <path fill="#adff48" d="M5 4h4v2H6v2H3V6h2zM8 11h3v2H8z"/><path fill="#fff" d="M7 2h4v1H7zM4 4h3v1H4zM3 5h2v2H3z"/>
+    </symbol>
+    <symbol id="folder" viewBox="0 0 20 18" shape-rendering="crispEdges">
+      <path fill="#111" d="M0 1h8l2 2h9v4h1l-2 10H0z"/>
+      <path fill="#ffff9e" d="M1 2h7l2 2h8v3H3L1 15z"/><path fill="#b17a00" d="M1 6h17v3H3l-2 6z"/>
+      <path fill="#fff" d="M3 7h16l-2 9H1z"/><path fill="#ffcc40" d="M4 8h15l-2 8H2z"/>
+    </symbol>
+    <symbol id="clock" viewBox="0 0 16 16" shape-rendering="crispEdges">
+      <circle cx="8" cy="8" r="7.8" fill="#040419"/><circle cx="8" cy="8" r="6.8" fill="white"/><circle cx="8" cy="8" r="5.5" fill="#95e4f7"/>
+      <path fill="#111" d="M7 3h1v5h4v1H7z"/><path fill="red" d="M7 8h2v2H7z"/>
+    </symbol>
+    <symbol id="yt" viewBox="0 0 24 24"><path fill="#e40018" d="M23.5 6.2a3.1 3.1 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3.1 3.1 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3.1 3.1 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3.1 3.1 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8z"/><path fill="white" d="M9.5 15.7V8.3l6.4 3.7z"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M18.9 1.5h3.3l-7.3 8.4L23.6 22.5h-6.8l-5.4-7.7-6.7 7.7H1.3l8.6-9.8L1.6 1.5h6.9l4.8 7zM17.6 20.6h2.6L7.2 3.2H4.5z"/></symbol>
+    <symbol id="nico" viewBox="0 0 24 24"><path fill="none" stroke="#000" stroke-width="2.3" stroke-linejoin="round" d="m7 1 5 5 5-5M5 20v3m14-3v3"/><rect x=".4" y="5" width="23.2" height="16.5" rx="3"/><rect x="3" y="7.7" width="18" height="11" rx="1.3" fill="white"/></symbol>
+    <symbol id="sc" viewBox="0 0 26 20"><path fill="#f60" d="M11 5a7 7 0 0 1 11 4 4.1 4.1 0 1 1 0 8H11zM9 6h1v11H9zM7 6h1v11H7zM5 8h1v9H5zM3 10h1v7H3zM1 11h1v5H1z"/></symbol>
+  </svg>
+  <div class="sky" aria-hidden="true"></div>
+  <dialog id="welcome" aria-label="ようこそ">
+    <div class="boot-top"></div>
+    <div class="boot-center">
+      <div class="welcome-text"><h2>ようこそ</h2>
+        <div class="loading" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+    <div class="boot-bottom">
+      <span><img src="assets/avatar.jpg" alt="" width="33" height="33"><b>M2P</b><small>Memory Reconstruction</small></span>
+      <button id="skip" type="button">スキップ</button>
+    </div>
+  </dialog>
+  <script>
+    try {
+      if((!location.hash||location.hash==='#home')&&!sessionStorage.getItem('m2p-welcome')){
+        const start=document.querySelector('#welcome');start.showModal();
+        sessionStorage.setItem('m2p-welcome','1');
+        window.autoBoot=setTimeout(()=>start.close(),3400);
+        document.querySelector('#skip').onclick=()=>start.close();
+      }
+    }catch{}
+  </script>
+  <header>
+    <nav aria-label="メインメニュー">
+      <a class="home raised" href="#home" aria-label="M2P トップ"><svg><use href="#pc"/></svg>M2P.exe</a>
+      <div class="divider"></div>
+      <a class="tab" href="#music"><svg><use href="#disc"/></svg>Music</a>
+      <a class="tab" href="#profile"><svg><use href="#doc"/></svg>Profile</a>
+      <a class="tab" href="#links"><svg><use href="#globe"/></svg>Links</a>
+      <a class="tab" href="#activity"><svg><use href="#folder"/></svg>Activity</a>
+      <div class="time inset" aria-label="日本時間"><svg><use href="#clock"/></svg><time id="jst"></time></div>
+    </nav>
+  </header>
+  <main id="home">
+    <div class="banner">
+      <h1 class="dream">
+        <img src="assets/desktop-dream.webp" width="2117" height="743" alt="" fetchpriority="high">
+        <span class="wordmark">M2P</span>
+      </h1>
+      <p class="tag"><span aria-hidden="true">✧</span> Memory Reconstruction <span aria-hidden="true">✧</span></p>
+    </div>
+    <nav class="shortcuts" aria-label="デスクトップ">
+      <button data-app="bin" title="ごみ箱"><svg><use href="#trash-art"/></svg><span>Recycle Bin</span></button>
+      <button data-app="memory" title="記憶のアーカイブ"><svg><use href="#album-art"/></svg><span>Memory Archive</span></button>
+      <button data-app="visual" title="音の可視化"><svg><use href="#visual-art"/></svg><span>Visualizer.exe</span></button>
+      <button data-app="guest" title="足跡帳"><svg><use href="#book-art"/></svg><span>Guestbook</span></button>
+      <button data-app="contact" title="楽曲制作・コラボのお問い合わせ" aria-haspopup="dialog"><svg><use href="#mail-art"/></svg><span>Contact</span></button>
+      <button data-app="welcome" title="起動画面をもう一度見る"><svg><use href="#boot-art"/></svg><span>ようこそ</span></button>
+    </nav>
+    <div class="desktop">
+      <section id="music" class="win raised" aria-labelledby="musicTitle">
+        <div class="titlebar"><svg><use href="#disc"/></svg><h2 id="musicTitle">Music Player.exe</h2></div>
+        <div class="body">
+          <div class="player">
+            <div class="screen sunk">
+              <a id="watch" target="_blank" rel="noopener" href="https://youtu.be/qsY2-8HziM4" aria-label="Before I Knew を再生"><img id="cover" src="assets/qsY2-8HziM4.jpg" alt="Before I Knew" width="1280" height="720"><span class="bigplay"></span></a>
+            </div>
+            <div class="deck">
+              <div class="lcd sunk">
+                <div class="counter"><span id="trackNo">TRACK 01 / 05</span><span class="bars" aria-hidden="true"></span></div>
+                <div class="song" aria-live="polite"><h3 id="name">Before I Knew</h3><p id="credit">M2P · AD:HOUSE 14</p></div>
+              </div>
+              <div class="transport">
+                <button id="prev" class="raised" title="前の曲" aria-label="前の曲"><span class="skip first"></span></button>
+                <button id="play" class="raised" title="再生" aria-label="再生"><span class="triangle"></span></button>
+                <button id="next" class="raised" title="次の曲" aria-label="次の曲"><span class="skip"></span></button>
+                <a id="direct" class="raised" href="https://youtu.be/qsY2-8HziM4" target="_blank" rel="noopener" title="YouTubeで開く"><svg><use href="#yt"/></svg>YouTube</a>
+              </div>
+            </div>
+          </div>
+          <div class="playlist sunk" role="group" aria-label="楽曲と試聴動画"></div>
+          <div class="track-tools"><button class="raised" id="song-memory"><svg><use href="#album-art"/></svg>作品の記録</button><button class="raised" id="song-fx"><svg><use href="#visual-art"/></svg>Visualizer.exe</button></div>
+        </div>
+      </section>
+      <div class="aside">
+        <section id="profile" class="win raised" aria-labelledby="profileTitle">
+          <div class="titlebar"><svg><use href="#doc"/></svg><h2 id="profileTitle">Profile.txt</h2></div>
+          <div class="body"><div class="paper sunk">
+            <div class="who">
+              <img src="assets/avatar.jpg" width="90" height="90" alt="M2Pのアーティストアイコン">
+              <div><h3>M2P</h3><p>Music Producer</p></div>
+            </div>
+            <p class="bio">ボカロエレクトロを軸に、Hyperpop、Hyperflip、Botanicaを行き来しながら曲を作っています。記憶や、訪れなかった未来のこと。透明なメロディにノイズを重ねて、絶望の中に少しだけ希望を残したい。</p>
+          </div></div>
+        </section>
+        <section id="links" class="win raised" aria-labelledby="linksTitle">
+          <div class="titlebar"><svg><use href="#globe"/></svg><h2 id="linksTitle">Links.url</h2></div>
+          <div class="body platforms">
+            <a class="raised" href="https://x.com/m2p_blue_error" target="_blank" rel="noopener"><svg><use href="#x"/></svg>X (Twitter)</a>
+            <a class="raised" href="https://www.youtube.com/@m2p_memory_reconstruction" target="_blank" rel="noopener"><svg><use href="#yt"/></svg>YouTube</a>
+            <a class="raised" href="https://www.nicovideo.jp/user/125201296/video?ref=pc_userpage_menu" target="_blank" rel="noopener"><svg><use href="#nico"/></svg>ニコニコ動画</a>
+            <a class="raised" href="https://on.soundcloud.com/Mr4HvICTkoacQn2qeK" target="_blank" rel="noopener"><svg><use href="#sc"/></svg>SoundCloud</a>
+            <a class="raised mail-entry" href="#contact" aria-haspopup="dialog"><svg><use href="#mail-art"/></svg>Contact　お問い合わせ</a>
+          </div>
+        </section>
+      </div>
+      <section id="activity" class="win raised" aria-labelledby="activityTitle">
+        <div class="titlebar"><svg><use href="#folder"/></svg><h2 id="activityTitle">Activity.log</h2></div>
+        <div class="body"><ul class="sunk">
+          <li><time datetime="2026-10-02">2026.10.02</time><span>Diverse SystemのYouTubeチャンネルで<a href="https://youtu.be/qsY2-8HziM4" target="_blank" rel="noopener">「Before I Knew」</a>が公開されました。</span></li>
+          <li><time datetime="2026-08-16">2026.08.16</time><span>コンピレーション<a href="https://diversesystem.bandcamp.com/track/before-i-knew" target="_blank" rel="noopener">『AD:HOUSE 14』</a>に「Before I Knew」で参加しました。</span></li>
+          <li><time datetime="2026-07-24">2026.07.24</time><span>LOST＋FOUNDの1st EP<a href="https://youtu.be/uW_EupZHPKM" target="_blank" rel="noopener">『Still Saving...』</a>のクロスフェードを公開しました。</span></li>
+          <li><time datetime="2026-04-07">2026.04.07</time><span><a href="https://youtu.be/x0LF3tlMFYs" target="_blank" rel="noopener">「Lonely Universe (M2P Remix)」</a>を公開しました。</span></li>
+          <li><time datetime="2026-01-08">2026.01.08</time><span><a href="https://youtu.be/dMHWdTIk4NE" target="_blank" rel="noopener">「DrivenSnow」</a>を公開しました。</span></li>
+          <li><time datetime="2025-10-22">2025.10.22</time><span>秋のM3に向けて、EP<a href="https://youtu.be/GUtER3yhm6o" target="_blank" rel="noopener">『XP』</a>のクロスフェードを公開しました。</span></li>
+        </ul></div>
+      </section>
+    </div>
+  </main>
+  <footer><p>this is not healing<span>_</span>this is noise</p><small>© M2P</small></footer>
+  <div class="shade" hidden></div>
+  <div class="notification raised" hidden role="status"><span></span><button class="raised">元に戻す</button></div>
+  <dialog id="utility" class="raised" aria-labelledby="util-title">
+    <div class="titlebar"><svg><use id="util-icon" href="#album-art"/></svg><h2 id="util-title"></h2>
+      <div class="tools">
+        <button class="max raised" type="button" aria-label="最大化" title="最大化"></button>
+        <button class="close raised" type="button" aria-label="閉じる" title="閉じる"></button>
+      </div>
+    </div>
+    <div id="util-page"></div>
+  </dialog>
+  <script src="site.js"></script>
+  <script src="connection.js"></script>
+  <script src="desktop.js"></script>
+  <script src="orbit.js"></script>
+  <script src="visual.js"></script>
+  <script src="guest.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>
