@@ -7,7 +7,7 @@ function contact(){
       <div class="mail-head">
         <div><h3>お問い合わせ</h3><p>To&nbsp; M2P</p></div>
         <div class="postage" aria-hidden="true">
-          <img src="assets/avatar.jpg" alt="" width="52" height="52">
+          <img src="assets/m2p-icon.png" alt="" width="52" height="52">
           <svg viewBox="0 0 104 60" fill="none" stroke="currentColor" stroke-width="1.6">
             <circle cx="31" cy="30" r="27"/><circle cx="31" cy="30" r="23"/>
             <path d="M1 22h59M1 38h59M59 20q12-6 22 0t22 0m-44 9q12-6 22 0t22 0m-44 9q12-6 22 0t22 0"/>
